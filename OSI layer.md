@@ -87,3 +87,9 @@ It makes sure both sides are ready to communicate.
 - It deals with physical components such as network cables, connectors, and fiber optic cables.
 - This layer is responsible for the actual transmission of data between connected devices.
 
+  <img width="850" height="1177" alt="OSI-Model-Layers-1" src="https://github.com/user-attachments/assets/2582ed55-f355-4416-91eb-e03d2c3aceae" />
+
+
+
+
+
