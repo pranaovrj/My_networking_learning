@@ -1,3 +1,41 @@
+# OSI Model (Open Systems Interconnection)
+
+## What is OSI Model?
+
+The **Open Systems Interconnection (OSI) Model** is a set of standards that defines how computers communicate over a network.
+
+In the OSI model, data flow is broken down into **seven layers** that build upon each other.
+
+The OSI model, created in **1984 by ISO**, is a reference framework that explains the process of transmitting data between computers.
+
+## The 7 Layers of the OSI Model
+
+1. Application Layer
+2. Presentation Layer
+3. Session Layer
+4. Transport Layer
+5. Network Layer
+6. Data Link Layer
+7. Physical Layer
+
+---
+
+## Before Understanding the OSI Model
+
+But first, we should know about two important concepts.
+
+### 1. DNS Resolution
+
+DNS Resolution is the process of converting a human-readable domain name into an IP address, so the computer can locate the server.
+
+It acts like a **digital phonebook**.
+
+### 2. TCP Handshake (Three-Way Handshake)
+
+The TCP Three-Way Handshake is the three-step process used by the Transmission Control Protocol (TCP) to set up a reliable connection between a client and a server before sending actual data.
+
+It makes sure both sides are ready to communicate.
+
 ## Understanding the 7 Layers of the OSI Model
 
 ### 7. Application Layer
