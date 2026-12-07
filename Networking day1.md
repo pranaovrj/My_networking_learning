@@ -89,6 +89,81 @@ It makes sure both sides are ready to communicate.
 
   <img width="850" height="1177" alt="OSI-Model-Layers-1" src="https://github.com/user-attachments/assets/2582ed55-f355-4416-91eb-e03d2c3aceae" />
 
+# Network Protocols and Ports
+
+## 1. Network Protocol
+
+A **network protocol** is a set of rules and standards that define how devices format, transmit, and receive data over a network, enabling communication between different devices.
+
+## 2. TCP (Transmission Control Protocol)
+
+TCP is a **connection-oriented protocol** that ensures reliable data transmission by delivering data in the correct order without loss or duplication.
+
+## 3. UDP (User Datagram Protocol)
+
+UDP is a **connectionless protocol** that provides faster data transmission with low overhead but does not guarantee data delivery or packet ordering.
+
+### TCP vs UDP
+
+| TCP | UDP |
+|---|---|
+| Connection-oriented | Connectionless |
+| Reliable data delivery | No guaranteed delivery |
+| Maintains data order | No guaranteed order |
+| Higher overhead | Lower overhead |
+| Example: HTTP, HTTPS, SSH | Example: DNS, online gaming, live streaming |
+
+## 4. What is a Port?
+
+A **port** is a logical communication endpoint used by an operating system to identify and direct network traffic to the appropriate application or service.
+
+- Port numbers range from **0 to 65,535** (16-bit unsigned number).
+- Each network service uses a specific port number to receive and process incoming traffic.
+- Ports allow multiple applications to communicate over the same network connection.
+
+**Example:** HTTP uses port `80`, while HTTPS uses port `443`.
+## Important Network Ports for DevOps
+
+| Port | Protocol / Service | Description |
+|---:|---|---|
+| 22 | SSH | Secure remote access to Linux servers |
+| 53 | DNS | Domain name resolution |
+| 80 | HTTP | Unencrypted web communication |
+| 443 | HTTPS | Secure web communication |
+| 3306 | MySQL | MySQL database connections |
+| 5432 | PostgreSQL | PostgreSQL database connections |
+| 2375 | Docker | Docker API without TLS |
+| 2376 | Docker | Docker API with TLS |
+| 3000 | Grafana | Monitoring dashboard |
+| 3306 | MySQL | Database connections |
+| 3389 | RDP | Remote access to Windows servers |
+| 5000 | Flask | Flask application server (default) |
+| 5432 | PostgreSQL | Database connections |
+| 6379 | Redis | Redis cache connections |
+| 8080 | Jenkins | Jenkins web interface (default) |
+| 8443 | HTTPS | Alternative secure web access |
+| 9090 | Prometheus | Monitoring and metrics collection |
+| 27017 | MongoDB | MongoDB database connections |
+
+## Port Number Ranges
+
+| Range | Category |
+|---|---|
+| 0–1023 | Well-Known Ports |
+| 1024–49151 | Registered Ports |
+| 49152–65535 | Dynamic / Private Ports |
+
+
+
+
+### IP Address vs Port
+
+- **IP Address:** Identifies a device on a network.
+- **Port Number:** Identifies the application or service running on that device.
+
+**Tip:** An IP address identifies *where* the data should go, while a port number identifies *which application* should receive it.
+
+
 
 
 
