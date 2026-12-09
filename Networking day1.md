@@ -26,7 +26,27 @@ But first, we should know about two important concepts.
 
 ### 1. DNS Resolution
 
-DNS Resolution is the process of converting a human-readable domain name into an IP address, so the computer can locate the server.
+DNS Resolution is the process of converting a human-readable domain name into an IP address, so the computer can locate the server. It acts like a **digital phonebook**.
+
+# How DNS Works
+
+When a user enters a domain name like `www.google.com`,
+DNS first checks the browser cache and operating system cache.
+It acts like a **digital phonebook**.
+
+If the IP address is not found, the request is sent to the
+configured DNS server, which may be the home router.
+
+The home router may check its DNS cache and forward the
+request to the ISP's DNS resolver.
+
+If the ISP resolver doesn't have the IP address cached,
+it queries the Root DNS Server, TLD Server, and
+Authoritative DNS Server.
+
+Once the IP address is obtained, it is returned to the
+user's device, and the browser connects to the web server
+to load the website.
 
 It acts like a **digital phonebook**.
 
