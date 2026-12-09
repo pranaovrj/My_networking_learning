@@ -150,6 +150,40 @@ Therefore:
 > Note: Not all IPv4 addresses are available for public internet use. Some address ranges are reserved for private networks, loopback, multicast, and other special purposes.
 
 ---
+# Private IP Address and Public IP Address
+
+## 1. Private IP Address
+
+A **Private IP Address** is an IP address used to identify
+devices within a local network, such as a home, office,
+or organization.
+
+Private IP addresses cannot be directly accessed
+over the public internet.
+
+### Example
+192.168.1.10
+
+### Private IP Address Ranges
+- 10.0.0.0 to 10.255.255.255
+- 172.16.0.0 to 172.31.255.255
+- 192.168.0.0 to 192.168.255.255
+
+---
+
+## 2. Public IP Address
+
+A **Public IP Address** is a globally unique IP address
+used to identify a device or network on the internet.
+
+Public IP addresses are typically assigned by an
+Internet Service Provider (ISP).
+
+### Example
+8.8.8.8
+
+---
+# Types of Public IP
 # Static IP Address vs Dynamic IP Address
 
 ## 1. Static IP Address
