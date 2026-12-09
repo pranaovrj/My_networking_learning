@@ -183,7 +183,6 @@ Internet Service Provider (ISP).
 8.8.8.8
 
 ---
-# Types of Public IP
 # Static IP Address vs Dynamic IP Address
 
 ## 1. Static IP Address
