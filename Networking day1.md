@@ -32,7 +32,7 @@ DNS Resolution is the process of converting a human-readable domain name into an
 
 When a user enters a domain name like `www.google.com`,
 DNS first checks the browser cache and operating system cache.
-It acts like a **digital phonebook**.
+
 
 If the IP address is not found, the request is sent to the
 configured DNS server, which may be the home router.
@@ -48,7 +48,7 @@ Once the IP address is obtained, it is returned to the
 user's device, and the browser connects to the web server
 to load the website.
 
-It acts like a **digital phonebook**.
+
 
 ### 2. TCP Handshake (Three-Way Handshake)
 
