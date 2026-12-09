@@ -150,6 +150,49 @@ Therefore:
 > Note: Not all IPv4 addresses are available for public internet use. Some address ranges are reserved for private networks, loopback, multicast, and other special purposes.
 
 ---
+# Static IP Address vs Dynamic IP Address
 
+## 1. Static IP Address
+
+A **Static IP Address** is an IP address that remains
+the same unless manually changed by the user or
+network administrator.
+
+It is commonly used for servers, printers, and
+network devices.
+
+### Example:
+- A database server is assigned `192.168.1.10`.
+- This IP address remains fixed.
+- Other devices can consistently connect to the server.
+
+## 2. Dynamic IP Address
+
+A **Dynamic IP Address** is an IP address that is
+automatically assigned by a DHCP (Dynamic Host
+Configuration Protocol) server.
+
+The IP address is assigned for a specific period
+called the **Lease Time**.
+
+After the lease expires or the device reconnects,
+the IP address may change.
+
+### Example:
+- A laptop connects to home Wi-Fi.
+- The DHCP server assigns `192.168.1.105`.
+- Later, the laptop may receive `192.168.1.110`.
+
+## Key Difference
+
+- **Static IP:** Manually configured and remains fixed.
+- **Dynamic IP:** Automatically assigned and may change.
+
+## Important Note
+
+Dynamic IPv4 addresses are commonly assigned using DHCP.
+
+IPv6 addresses can be assigned dynamically using
+DHCPv6 or SLAAC.
 
 
