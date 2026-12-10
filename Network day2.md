@@ -228,4 +228,15 @@ Dynamic IPv4 addresses are commonly assigned using DHCP.
 IPv6 addresses can be assigned dynamically using
 DHCPv6 or SLAAC.
 
+# What is Subnetting?
+
+Subnetting is the process of dividing a large network into smaller networks called subnets to improve IP address utilization, network performance, security, and management.
+
+## Why Do We Use Subnetting?
+
+1. **Efficient IP utilization:** Reduces IP address wastage.
+2. **Better performance:** Reduces broadcast traffic.
+3. **Improved security:** Helps isolate different network segments.
+4. **Easy management:** Makes networks easier to organize and troubleshoot.
+
 
