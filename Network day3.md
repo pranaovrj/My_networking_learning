@@ -81,6 +81,7 @@ For /24:
 = 256
 
 Usable IP Addresses = 256 - 2
+**Note:** The 2-IP reservation rule applies to traditional IPv4 subnets. Special cases such as `/31` point-to-point networks work differently.
 
 # Linux Networking Commands
 
@@ -504,7 +505,3 @@ The file will be downloaded into the current working directory.
 | `host` | Perform simple DNS lookup |
 | `curl` | Test URLs and HTTP APIs |
 | `wget` | Download files |
-                    = 254
-```
-
-**Note:** The 2-IP reservation rule applies to traditional IPv4 subnets. Special cases such as `/31` point-to-point networks work differently.
